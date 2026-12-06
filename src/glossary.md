@@ -1,0 +1,27 @@
+# Glossary
+
+- **Agent:** A system that observes context and selects actions to pursue a goal.
+- **Algorithm:** A defined procedure for solving a problem or performing a computation.
+- **Artificial intelligence (AI):** The field of building systems that perform tasks associated with intelligence.
+- **Attention:** A neural-network operation that weights relationships among parts of an input.
+- **Bias:** A systematic tendency in data, measurement, model behavior, or decisions; the term has multiple technical meanings.
+- **Data leakage:** Information from outside the proper training process improperly influences a model or its evaluation.
+- **Deep learning:** Machine learning using neural networks with multiple learned layers.
+- **Embedding:** A vector representation of an item, often designed to encode useful similarity.
+- **Fine-tuning:** Further training a pretrained model on data for a particular task or behavior.
+- **Foundation model:** A broadly trained model that can be adapted to a range of downstream tasks.
+- **Generalization:** A model's ability to perform on relevant data beyond its training examples.
+- **Generative AI:** AI systems that generate new content such as text, images, audio, or code.
+- **Hallucination:** An informal term for generated content that is unsupported or incorrect but presented as plausible.
+- **Inference:** Using a trained model to produce an output from an input.
+- **Machine learning (ML):** Methods that enable systems to learn patterns from data or experience.
+- **Model:** A representation or learned function used to make predictions, decisions, or generate outputs.
+- **Overfitting:** Learning training-specific patterns that do not generalize well to new data.
+- **Pretraining:** Broad initial training that precedes adaptation or task-specific use.
+- **Prompt:** Input instructions or context provided to a generative model.
+- **Retrieval-augmented generation (RAG):** A system pattern that retrieves external information and provides it to a generative model.
+- **Token:** A unit used to represent text for a language model; it may be smaller or larger than a word.
+- **Transformer:** A neural-network architecture based on attention, commonly used in language and multimodal models.
+- **Training:** The process of fitting model parameters using data and an optimization method.
+- **Validation set:** Data used to compare or tune models during development.
+- **Test set:** Held-out data used for an evaluation that should not guide model fitting.

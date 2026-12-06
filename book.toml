@@ -1,0 +1,21 @@
+[book]
+title = "Artificial Intelligence: From Its Origins to the Present"
+authors = ["AI Book contributors"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "navy"
+preferred-dark-theme = "navy"
+site-url = "/ai-book/"
+git-repository-url = "https://github.com/shivanshu-semwal/ai-book"
+edit-url-template = "https://github.com/shivanshu-semwal/ai-book/edit/main/{path}"
+additional-js = ["mermaid.min.js", "mermaid-init.js", "external-links.js"]
+
+[preprocessor]
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
